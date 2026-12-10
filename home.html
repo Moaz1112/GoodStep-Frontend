@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoodStep - Activities</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Good<span>Step</span></h2>
+
+        <div class="nav-links">
+            <a href="home.html">Activities</a>
+            <a href="dashboard.html">My Dashboard</a>
+            <a href="donations.html">Donations</a>
+            <a href="profile.html">My Profile</a>
+            <a href="admin.html" id="adminLink" style="display:none">Admin</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </div>
+    </nav>
+
+    <section class="join-section">
+        <h2 id="welcomeText">Loading...</h2>
+        <p>Give your time and make a difference in your community.</p>
+    </section>
+
+    <section class="activities-section">
+        <h2>Available Activities</h2>
+
+        <p class="section-description">
+            Find an activity and take your next GoodStep.
+        </p>
+
+        <p id="message"></p>
+
+        <div class="activities-container" id="result"></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 GoodStep. All rights reserved.</p>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="home.js"></script>
+
+</body>
+</html>
