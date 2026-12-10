@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoodStep - My Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2>Good<span>Step</span></h2>
+
+        <div class="nav-links">
+            <a href="home.html">Activities</a>
+            <a href="dashboard.html">My Dashboard</a>
+            <a href="donations.html">Donations</a>
+            <a href="profile.html">My Profile</a>
+            <a href="admin.html" id="adminLink" style="display:none">Admin</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </div>
+    </nav>
+
+    <section class="join-section">
+        <h2>My Dashboard</h2>
+        <p id="welcomeText">Loading...</p>
+    </section>
+
+    <section class="activities-section">
+        <h2>My Volunteering Summary</h2>
+
+        <div class="activities-container">
+
+            <div class="activity-card">
+                <h3>Registered Activities</h3>
+                <h2 id="registeredCount">0</h2>
+            </div>
+
+            <div class="activity-card">
+                <h3>Completed Activities</h3>
+                <h2 id="completedCount">0</h2>
+            </div>
+
+            <div class="activity-card">
+                <h3>Total Volunteering Hours</h3>
+                <h2 id="totalHours">0</h2>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="activities-section">
+        <h2>My Registered Activities</h2>
+
+        <p class="section-description">
+            View and manage your current reservations.
+        </p>
+
+        <p id="message"></p>
+
+        <div class="activities-container" id="registeredResult"></div>
+    </section>
+
+    <section class="activities-section">
+        <h2>Volunteering History</h2>
+
+        <p class="section-description">
+            View your completed activities and volunteering hours.
+        </p>
+
+        <div class="activities-container" id="historyResult"></div>
+    </section>
+
+    <section class="activities-section">
+        <h2>Cancelled Activities</h2>
+
+        <div class="activities-container" id="cancelledResult"></div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 GoodStep. All rights reserved.</p>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="dashboard.js"></script>
+
+</body>
+</html>
