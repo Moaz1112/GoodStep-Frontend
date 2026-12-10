@@ -1,0 +1,233 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f8f6;
+    color: #333;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 8%;
+    background-color: white;
+    color: #164b35;
+}
+
+.navbar h2 {
+    font-size: 30px;
+}
+
+.navbar h2 span {
+    color: #65a765;
+}
+
+.nav-links {
+    display: flex;
+    gap: 22px;
+}
+
+.navbar a {
+    color: #164b35;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #65a765;
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(22, 75, 53, 0.75),
+        rgba(22, 75, 53, 0.75)
+    ), url("images/Volunteer.webp");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 140px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #e3efc8;
+    color: #164b35;
+    padding: 14px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.hero-btn:hover {
+    background-color: white;
+}
+
+.about-section {
+    padding: 65px 8%;
+    text-align: center;
+    background-color: white;
+}
+
+.about-section h2 {
+    color: #164b35;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    max-width: 750px;
+    margin: 0 auto;
+    font-size: 17px;
+    color: #666;
+}
+
+.activities-section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.activities-section h2 {
+    color: #164b35;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.activities-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.activity-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #e1e8e3;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s;
+}
+
+.activity-card:hover {
+    transform: translateY(-5px);
+}
+
+.activity-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.activity-card h3 {
+    color: #164b35;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.activity-card p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.card-btn {
+    display: inline-block;
+    background-color: #164b35;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+
+.card-btn:hover {
+    background-color: #38845b;
+}
+
+.join-section {
+    background-color: #e3efc8;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.join-section h2 {
+    color: #164b35;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.join-section p {
+    margin-bottom: 20px;
+}
+
+.join-section .hero-btn {
+    background-color: #164b35;
+    color: white;
+}
+
+.join-section .hero-btn:hover {
+    background-color: #38845b;
+}
+
+footer {
+    background-color: #164b35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        display: block;
+        text-align: center;
+        padding: 20px 5%;
+    }
+
+    .nav-links {
+        display: block;
+        margin-top: 15px;
+    }
+
+    .navbar a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .activities-section {
+        padding: 40px 5%;
+    }
+}
