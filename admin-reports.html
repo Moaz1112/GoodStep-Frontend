@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoodStep - Attendance Reports</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2><a href="index.html">Good<span>Step</span></a></h2>
+
+        <div class="nav-links">
+            <a href="admin.html">Admin Dashboard</a>
+            <a href="admin-activities.html">Activities</a>
+            <a href="admin-reservations.html">Reservations</a>
+            <a href="admin-donations.html">Donations</a>
+            <a href="admin-reports.html">Reports</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </div>
+    </nav>
+
+    <section class="join-section">
+        <h2>Attendance Reports</h2>
+        <p id="welcomeText">Loading...</p>
+    </section>
+
+    <section class="activities-section" id="adminContent" style="display:none;">
+
+        <h2>Volunteer Attendance</h2>
+
+        <p class="section-description">
+            View attendance for each activity and filter by date or cause.
+        </p>
+
+        <div class="form-card" style="margin:30px auto; text-align:left;">
+
+            <form id="reportForm">
+
+                <div class="input-group">
+                    <label for="reportDate">Filter by Date</label>
+                    <input type="date" id="reportDate">
+                </div>
+
+                <div class="input-group">
+                    <label for="reportCause">Filter by Cause</label>
+                    <input type="text" id="reportCause" placeholder="Food Support">
+                </div>
+
+                <button type="submit">View Reports</button>
+
+                <button type="button" id="clearFiltersBtn"
+                    style="margin-top:10px; background-color:gray;">
+                    Clear Filters
+                </button>
+
+            </form>
+
+        </div>
+
+        <p id="reportMessage"></p>
+
+        <div class="activities-container" id="reportsResult"></div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 GoodStep. All rights reserved.</p>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="admin.js"></script>
+    <script src="admin-reports.js"></script>
+
+</body>
+</html>

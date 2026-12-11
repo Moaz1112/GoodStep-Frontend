@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoodStep - Manage Donations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2><a href="index.html">Good<span>Step</span></a></h2>
+
+        <div class="nav-links">
+            <a href="admin.html">Admin Dashboard</a>
+            <a href="admin-activities.html">Activities</a>
+            <a href="admin-reservations.html">Reservations</a>
+            <a href="admin-donations.html">Donations</a>
+            <a href="admin-reports.html">Reports</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </div>
+    </nav>
+
+    <section class="join-section">
+        <h2>Manage Donations</h2>
+        <p id="welcomeText">Loading...</p>
+    </section>
+
+    <section class="activities-section" id="adminContent" style="display:none;">
+
+        <h2>All Donations</h2>
+
+        <p class="section-description">
+            Manage donation collection and update donation status.
+        </p>
+
+        <p id="donationMessage"></p>
+
+        <div class="activities-container" id="donationsResult"></div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 GoodStep. All rights reserved.</p>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="admin.js"></script>
+    <script src="admin-donations.js"></script>
+
+</body>
+</html>
