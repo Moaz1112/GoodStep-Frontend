@@ -11,15 +11,21 @@
 <body>
 
     <nav class="navbar">
-        <h2>Good<span>Step</span></h2>
+        <h2><a href="index.html">Good<span>Step</span></a></h2>
 
         <div class="nav-links">
             <a href="index.html">Home</a>
             <a href="#about">About Us</a>
-            <a href="#activities">Activities</a>
+            <a href="home.html">Activities</a>
             <a href="donations.html">Donate</a>
-            <a href="login.html">Login</a>
-            <a href="signup.html">Sign Up</a>
+
+            <a href="login.html" id="loginLink">Login</a>
+            <a href="signup.html" id="signupLink">Sign Up</a>
+
+            <a href="dashboard.html" id="dashboardLink" style="display:none">My Dashboard</a>
+            <a href="profile.html" id="profileLink" style="display:none">My Profile</a>
+            <a href="admin.html" id="adminLink" style="display:none">Admin</a>
+            <a href="#" id="logoutBtn" style="display:none">Logout</a>
         </div>
     </nav>
 
@@ -31,7 +37,7 @@
             and make a difference with GoodStep.
         </p>
 
-        <a href="#activities" class="hero-btn">Volunteer Now</a>
+        <a href="home.html" class="hero-btn">Volunteer Now</a>
         <a href="donations.html" class="hero-btn">Donate Now</a>
     </header>
 
@@ -65,7 +71,7 @@
                     Help provide food and essential supplies
                     to families in need.
                 </p>
-                <a href="login.html" class="card-btn">Get Involved</a>
+                <a href="home.html" class="card-btn">Get Involved</a>
             </div>
 
             <div class="activity-card">
@@ -76,7 +82,7 @@
                     Support local communities through volunteering
                     and charity activities.
                 </p>
-                <a href="login.html" class="card-btn">Get Involved</a>
+                <a href="home.html" class="card-btn">Get Involved</a>
             </div>
 
             <div class="activity-card">
@@ -94,7 +100,7 @@
 
     </section>
 
-    <section class="join-section">
+    <section class="join-section" id="joinSection">
 
         <h2>Take Your First GoodStep</h2>
 
@@ -107,8 +113,12 @@
     </section>
 
     <footer>
+        <p id="message"></p>
         <p>&copy; 2026 GoodStep. All rights reserved.</p>
     </footer>
+
+    <script src="config.js"></script>
+    <script src="index.js"></script>
 
 </body>
 

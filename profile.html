@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoodStep - My Profile</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2><a href="index.html">Good<span>Step</span></a></h2>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="home.html">Activities</a>
+            <a href="dashboard.html">My Dashboard</a>
+            <a href="donations.html">Donations</a>
+            <a href="profile.html">My Profile</a>
+            <a href="admin.html" id="adminLink" style="display:none">Admin</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </div>
+    </nav>
+
+    <section class="join-section">
+        <h2>My Profile</h2>
+        <p id="welcomeText">Loading...</p>
+    </section>
+
+    <section class="activities-section">
+
+        <h2>Account Information</h2>
+
+        <p class="section-description">
+            View and update your personal information.
+        </p>
+
+        <div class="form-card" style="margin:30px auto; text-align:left;">
+
+            <form id="profileForm">
+
+                <div class="input-group">
+                    <label for="username">Username</label>
+                    <input type="text" id="username">
+                </div>
+
+                <div class="input-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email">
+                </div>
+
+                <div class="input-group">
+                    <label>Account Role</label>
+                    <p id="roleText"></p>
+                </div>
+
+                <p id="message" style="margin-bottom:15px;"></p>
+
+                <button type="submit">Save Changes</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 GoodStep. All rights reserved.</p>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="profile.js"></script>
+
+</body>
+</html>
