@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoodStep - Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <h2><a href="index.html">Good<span>Step</span></a></h2>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="home.html">Activities</a>
+            <a href="dashboard.html">My Dashboard</a>
+            <a href="donations.html">Donations</a>
+            <a href="profile.html">My Profile</a>
+            <a href="admin.html">Admin</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </div>
+    </nav>
+
+    <section class="join-section">
+        <h2>Admin Dashboard</h2>
+        <p id="welcomeText">Loading...</p>
+        <p>Manage GoodStep activities, reservations and donations.</p>
+    </section>
+
+    <section class="activities-section" id="adminContent" style="display:none;">
+
+        <h2>Admin Management</h2>
+
+        <div class="activities-container">
+
+            <div class="activity-card">
+                <h3>Activities</h3>
+                <p>Create, edit and delete activities.</p>
+                <a href="admin-activities.html" class="card-btn">
+                    Manage Activities
+                </a>
+            </div>
+
+            <div class="activity-card">
+                <h3>Reservations</h3>
+                <p>Manage volunteer reservations.</p>
+                <a href="admin-reservations.html" class="card-btn">
+                    Manage Reservations
+                </a>
+            </div>
+
+            <div class="activity-card">
+                <h3>Donations</h3>
+                <p>Manage donation collection and status.</p>
+                <a href="admin-donations.html" class="card-btn">
+                    Manage Donations
+                </a>
+            </div>
+
+            <div class="activity-card">
+                <h3>Attendance Reports</h3>
+                <p>View volunteer attendance reports.</p>
+                <a href="admin-reports.html" class="card-btn">
+                    View Reports
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 GoodStep. All rights reserved.</p>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="admin.js"></script>
+    <script>
+        loadUser();
+    </script>
+
+</body>
+</html>

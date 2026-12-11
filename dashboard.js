@@ -62,8 +62,8 @@ function createActivityCard(activity) {
         new Date(activity.ACTIVITY_DATE).toLocaleDateString("en-GB");
 
     const time = document.createElement("p");
-    time.textContent = "Time: " + activity.START_TIME +
-        " - " + activity.END_TIME;
+    time.textContent = "Time: " + formatTime(activity.START_TIME) +
+        " - " + formatTime(activity.END_TIME);
 
     const status = document.createElement("p");
     status.textContent = "Status: " + activity.STATUS;

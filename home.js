@@ -57,6 +57,25 @@ async function getActivities() {
             return;
         }
 
+        const reservationRes = await fetch(`${API}/reservations/me`, {
+            method: "GET",
+            credentials: "include"
+        });
+
+        if (reservationRes.status === 401) {
+            window.location.href = "login.html";
+            return;
+        }
+
+        const reservationData = await reservationRes.json();
+
+        if (!reservationRes.ok) {
+            result.textContent = reservationData.message;
+            return;
+        }
+
+        const reservations = reservationData.data;
+
         if (!data.data || data.data.length === 0) {
             result.textContent = "No activities available.";
             return;
@@ -85,8 +104,8 @@ async function getActivities() {
                 new Date(activity.ACTIVITY_DATE).toLocaleDateString("en-GB");
 
             const time = document.createElement("p");
-            time.textContent = "Time: " + activity.START_TIME +
-                " - " + activity.END_TIME;
+            time.textContent = "Time: " + formatTime(activity.START_TIME) +
+                " - " + formatTime(activity.END_TIME);
 
             const capacity = document.createElement("p");
             capacity.textContent = "Volunteers Needed: " + activity.CAPACITY;
@@ -99,7 +118,25 @@ async function getActivities() {
             button.className = "card-btn";
             button.textContent = "Apply Now";
 
-            if (activity.REMAINING_SLOTS <= 0) {
+            let reservationStatus = "";
+
+            for (let i = 0; i < reservations.length; i++) {
+                if (reservations[i].ACTIVITY_ID === activity.ID) {
+                    reservationStatus = reservations[i].STATUS;
+                }
+            }
+
+            if (reservationStatus === "Registered") {
+                button.textContent = "Already Registered";
+                button.disabled = true;
+                button.style.backgroundColor = "gray";
+
+            } else if (reservationStatus === "Completed") {
+                button.textContent = "Completed";
+                button.disabled = true;
+                button.style.backgroundColor = "gray";
+
+            } else if (activity.REMAINING_SLOTS <= 0) {
                 button.textContent = "No Remaining Slots";
                 button.disabled = true;
                 button.style.backgroundColor = "gray";
