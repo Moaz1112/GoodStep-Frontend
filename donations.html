@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GoodStep - Donations</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <h2><a href="index.html">Good<span>Step</span></a></h2>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="home.html">Activities</a>
+            <a href="dashboard.html">My Dashboard</a>
+            <a href="donations.html">Donations</a>
+            <a href="profile.html">My Profile</a>
+            <a href="admin.html" id="adminLink" style="display:none">Admin</a>
+            <a href="#" id="logoutBtn">Logout</a>
+        </div>
+    </nav>
+
+    <section class="join-section">
+        <h2>Make a Difference</h2>
+        <p id="welcomeText">Loading...</p>
+        <p>Your donation can help people in need.</p>
+    </section>
+
+    <section class="activities-section">
+
+        <h2>Make a Donation</h2>
+
+        <p class="section-description">
+            Our representative will collect your donation at your address.
+        </p>
+
+        <div class="form-card" style="margin:30px auto; text-align:left;">
+
+            <form id="donationForm">
+
+                <div class="input-group">
+                    <label for="amount">Donation Amount (EGP)</label>
+                    <input type="number" id="amount" placeholder="Enter amount">
+                </div>
+
+                <div class="input-group">
+                    <label for="cause">Donation Cause</label>
+
+                    <select id="cause" style="width:100%; padding:12px; border:1px solid #ccc; border-radius:5px;">
+                        <option value="">Select a cause</option>
+                        <option value="Food Support">Food Support</option>
+                        <option value="Community Support">Community Support</option>
+                        <option value="General Donation">General Donation</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="paymentMethod">Payment Method</label>
+
+                    <select id="paymentMethod" style="width:100%; padding:12px; border:1px solid #ccc; border-radius:5px;">
+                        <option value="">Select payment method</option>
+                        <option value="Cash">Cash on Collection</option>
+                        <option value="Card">Card on Collection</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="address">Collection Address</label>
+                    <input type="text" id="address" placeholder="Enter your address">
+                </div>
+
+                <div class="input-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="text" id="phone" placeholder="Enter your phone number">
+                </div>
+
+                <p id="message" style="margin-bottom:15px;"></p>
+
+                <button type="submit">Submit Donation</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <section class="activities-section">
+
+        <h2>My Donations</h2>
+
+        <p class="section-description">
+            View your donations and track their status.
+        </p>
+
+        <div class="activities-container" id="result"></div>
+
+    </section>
+
+    <footer>
+        <p>&copy; 2026 GoodStep. All rights reserved.</p>
+    </footer>
+
+    <script src="config.js"></script>
+    <script src="donations.js"></script>
+
+</body>
+
+</html>
